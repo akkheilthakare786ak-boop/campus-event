@@ -1,0 +1,183 @@
+{
+  "events": [
+    {
+      "id": "e1",
+      "title": "AI Ethics Forum",
+      "description": "Panel on bias & governance.",
+      "datetime": "2025-11-12T18:30:00Z",
+      "location": "Science Hall 101",
+      "capacity": 100,
+      "seatsRemaining": 12,
+      "tags": [
+        "AI",
+        "ethics"
+      ]
+    },
+    {
+      "id": "e2",
+      "title": "Intro to React Workshop",
+      "description": "Hands-on React basics.",
+      "datetime": "2025-11-15T14:00:00Z",
+      "location": "CompSci Lab",
+      "capacity": 30,
+      "seatsRemaining": 5,
+      "tags": [
+        "web",
+        "react"
+      ]
+    }
+  ],
+  "rsvps": [
+    {
+      "id": "r1",
+      "eventId": "e1",
+      "userId": "u1",
+      "status": "yes"
+    },
+    {
+      "id": "59e3",
+      "eventId": "e1",
+      "userId": "1762903128405",
+      "status": "yes"
+    },
+    {
+      "id": "2bde",
+      "eventId": "e2",
+      "userId": "1762904081389",
+      "status": "no"
+    },
+    {
+      "id": "0bc9",
+      "eventId": "e1",
+      "userId": "1762904114800",
+      "status": "waitlist"
+    },
+    {
+      "id": "9935",
+      "eventId": "e1",
+      "userId": "1762904255881",
+      "status": "yes"
+    },
+    {
+      "id": "f209",
+      "eventId": "e1",
+      "userId": "1762904703841",
+      "status": "yes"
+    },
+    {
+      "id": "7213",
+      "eventId": "e1",
+      "userId": "1762904703841",
+      "status": "no"
+    },
+    {
+      "id": "a6c2",
+      "eventId": "e2",
+      "userId": "1762904703841",
+      "status": "yes"
+    },
+    {
+      "id": "9008",
+      "eventId": "e1",
+      "userId": "1762904703841",
+      "status": "yes"
+    },
+    {
+      "id": "de92",
+      "eventId": "e1",
+      "userId": "1762906089216",
+      "status": "yes"
+    },
+    {
+      "id": "965d",
+      "eventId": "e1",
+      "userId": "1762906089216",
+      "status": "yes"
+    },
+    {
+      "id": "dd5f",
+      "eventId": "e1",
+      "userId": "1762920490315",
+      "status": "yes"
+    },
+    {
+      "id": "a89f",
+      "eventId": "e2",
+      "userId": "1762920490315",
+      "status": "no"
+    },
+    {
+      "id": "9c20",
+      "eventId": "e1",
+      "userId": "1762920764408",
+      "status": "yes"
+    },
+    {
+      "id": "3095",
+      "eventId": "e1",
+      "userId": "1762920764408",
+      "status": "yes"
+    },
+    {
+      "id": "f7f0",
+      "eventId": "e1",
+      "userId": "1762921451128",
+      "status": "yes"
+    },
+    {
+      "id": "5d58",
+      "eventId": "e2",
+      "userId": "1762921451128",
+      "status": "no"
+    },
+    {
+      "id": "e176",
+      "eventId": "e2",
+      "userId": "1763866619079",
+      "status": "yes"
+    },
+    {
+      "id": "bbb8",
+      "eventId": "e1",
+      "userId": "1763866619079",
+      "status": "no"
+    },
+    {
+      "id": "131f",
+      "eventId": "e2",
+      "userId": "1763866762676",
+      "status": "no"
+    },
+    {
+      "id": "200f",
+      "eventId": "e2",
+      "userId": "1763866762676",
+      "status": "yes"
+    },
+    {
+      "id": "fb80",
+      "eventId": "e1",
+      "userId": "1763866791445",
+      "status": "yes"
+    },
+    {
+      "id": "76ea",
+      "eventId": "e1",
+      "userId": "1763866791445",
+      "status": "no"
+    },
+    {
+      "id": "ace2",
+      "eventId": "e1",
+      "userId": "1763866791445",
+      "status": "waitlist"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alex Student",
+      "email": "alex@example.edu"
+    }
+  ]
+}
